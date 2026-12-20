@@ -1,7 +1,7 @@
 # Curlew prior-art map
 
 **Version:** 0.1 — initial scoping review, 2026-12-19  
-**Status:** preliminary; not a systematic literature review, patent search or novelty opinion.
+**Status:** historical preliminary map; superseded for the novelty decision by the [expanded review](prior-art/SYSTEMATIC-REVIEW.md), [competitor matrix](prior-art/COMPETITOR-MATRIX.md), [search log](prior-art/SEARCH-LOG.md) and [blocked novelty gate](prior-art/NOVELTY-GATE.md). Retained as foundational context; not a patent search or novelty opinion.
 
 ## Review method
 

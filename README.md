@@ -8,17 +8,21 @@ Curlew investigates whether a language designed for AI-assisted software constru
 
 ## Status
 
-Research and design phase. The proposed language, compiler, and verification guarantees are not implemented. Novelty is a research question, not an established claim.
+**Research gate G1 blocked (2026-12-19).** The expanded prior-art mapping found substantial overlap with existing AI-native verification languages and proof/effect/authorization systems. Novelty for the present thesis is not established. No compiler implementation or automatic pivot; see the decision gate below.
 
 ## Research foundation
 
 - [Research charter](docs/RESEARCH_CHARTER.md) — hypotheses, non-goals and gates.
-- [Prior-art map](docs/PRIOR-ART.md) — scoping review and competing explanations.
+- [Prior-art map](docs/PRIOR-ART.md) — initial scoping review (historical foundation).
+- [Expanded systematic prior-art mapping](docs/prior-art/SYSTEMATIC-REVIEW.md) — coverage, methods and limitations.
+- [Competitor matrix](docs/prior-art/COMPETITOR-MATRIX.md) — close system and mechanism comparisons.
+- [Novelty decision gate](docs/prior-art/NOVELTY-GATE.md) — stop/go criteria; current thesis blocked.
+- [Search log](docs/prior-art/SEARCH-LOG.md) — query and source records.
 - [Core 0.1 specification](docs/CORE-SPEC.md) — proposed syntax, semantics, effects and verification obligations.
 - [Evidence and assurance protocol](docs/ASSURANCE-PROTOCOL.md) — independent proof, provenance, authorization and admission.
 - [Evaluation protocol](docs/EVALUATION.md) — matched baselines, adversarial fixtures and reproducibility.
 
-These are initial research drafts for G1 review, not implemented features or proven results.
+The initial drafts are retained for historical evaluation, not implemented features or proven results. G1 must be explicitly reopened before language design is frozen or implementation begins.
 
 ## Design direction
 
@@ -31,13 +35,13 @@ These are initial research drafts for G1 review, not implemented features or pro
 
 Formal guarantees will be limited to the properties, semantic model, assumptions, and trusted computing base actually established. Formal verification alone cannot establish that a specification faithfully captures human intent.
 
-## Proposed architecture
+## Historical proposed architecture (not approved for implementation)
 
 A dual-layer design: a specification and verification core independent of a native executable language, with soundly modeled foreign-language integration as a possible later research direction.
 
 Initial research candidates include a Rust implementation, SMT-based proof-obligation discharge (e.g., Z3), independently checkable evidence where feasible, and a restricted reference interpreter before production code generation. These are provisional choices.
 
-## Research roadmap
+## Research roadmap (paused at step 1)
 
 1. Establish the research charter and systematic prior-art review.
 2. Define the core calculus, operational semantics, observation model, and threat model.

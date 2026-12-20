@@ -5,7 +5,8 @@ Curlew is a verification-native programming language **research project**, not a
 ## Canonical research documents
 
 - [Research charter](docs/RESEARCH_CHARTER.md): purpose, hypotheses and gates.
-- [Prior-art map](docs/PRIOR-ART.md): known work and limits on novelty claims.
+- [Prior-art map](docs/PRIOR-ART.md): initial scoping work.
+- [Expanded prior-art review](docs/prior-art/SYSTEMATIC-REVIEW.md), [competitor matrix](docs/prior-art/COMPETITOR-MATRIX.md), [search log](docs/prior-art/SEARCH-LOG.md) and [novelty gate](docs/prior-art/NOVELTY-GATE.md): current research decision.
 - [Core specification](docs/CORE-SPEC.md): candidate semantics and theorem.
 - [Assurance protocol](docs/ASSURANCE-PROTOCOL.md): evidence and admission.
 - [Evaluation protocol](docs/EVALUATION.md): baseline comparisons and conformance fixtures.
@@ -21,4 +22,4 @@ Curlew is a verification-native programming language **research project**, not a
 7. Make small reviewable changes; run relevant tests and report actual commands/results. Do not claim a test passed without executing it. Update docs when implementation semantics change.
 8. Do not assume a proposed architecture, solver or name collision check establishes legal clearance or research novelty.
 
-G0 is a draft milestone for review; compiler implementation is intentionally gated by G1.
+**G1 is BLOCKED (2026-12-19).** Do not freeze semantics, implement a compiler/interpreter or automatically pivot to a different research direction. The original combination is not established as novel. Only after the owner explicitly approves a new falsifiable research question and the evidence requirements in the novelty gate are met may G1 be reopened. Existing drafts are historical proposals, not frozen specifications.

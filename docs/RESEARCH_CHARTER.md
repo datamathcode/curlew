@@ -1,8 +1,10 @@
 # Curlew research charter
 
 **Version:** 0.1 — provisional, 2026-12-19  
-**Status:** proposal for review; no novelty, soundness or performance result yet  
+**Status:** original proposal retained; G1 blocked pending novelty decision (2026-12-19); no novelty, soundness or performance result yet  
 **Canonical repository:** datamathcode/curlew
+
+The [expanded prior-art review](prior-art/SYSTEMATIC-REVIEW.md) supersedes the novelty assessment in the original charter; see [decision register and stop/go gate](prior-art/NOVELTY-GATE.md). The research question, hypotheses and implementation scope below are historical candidates, not permission to advance.
 
 ## 1. Problem and thesis
 
@@ -60,14 +62,14 @@ The fixed contract and reference oracle must be external to the candidate. Use u
 | Gate | Required evidence |
 |---|---|
 | G0 research foundation | Draft charter, dated prior-art map and draft formal core; explicit open questions. |
-| G1 semantic freeze | Reviewed grammar, typing rules, semantics, policy definition; proof sketch expanded into a rigorous argument; adversarial fixtures frozen. |
+| G1 semantic freeze (BLOCKED) | Owner-approved novelty reassessment satisfying the [decision gate](prior-art/NOVELTY-GATE.md); reviewed grammar, typing rules, semantics, policy definition; proof sketch expanded into a rigorous argument; adversarial fixtures frozen. |
 | G2 reference interpreter | Typed AST, parser/type checker, deterministic abstract interpreter, documented arithmetic and trace behavior, executable fixtures; no real IO. |
 | G3 proof obligations | Soundness argument linking symbolic execution to interpreter semantics; reproducible VCs; solver adapter and counterexample replay; unknown is blocked. |
 | G4 evidence gate | Recomputed obligations, supported proof-certificate verification, canonical digest binding, approval/revocation tests, no ambient authority. |
 | G5 comparative evaluation | Frozen protocol, pinned versions/models/prompts, matched baselines and ablations, raw results and uncertainty estimates. |
 | G6 external release | Review limitations, TCB, security reporting, licensing and documentation. Do not assert production assurance until it is separately earned. |
 
-The repository remains a research artifact. G0 documents are drafts for review; none of the implementation gates is claimed complete.
+The repository remains a research artifact. G0 documents are drafts for review; none of the implementation gates is claimed complete. No compiler or reference interpreter work until an explicit positive G1 decision.
 
 ## 7. Reproducibility and publication
 
@@ -80,3 +82,5 @@ Before experiments, publish task families, outcome taxonomy, budget and model se
 - D003: Rust is the implementation candidate; Z3 may explore VCs while certificate-producing cvc5/Alethe and Carcara are evaluated separately. No solver, proof format or implementation backend is committed by this charter.
 - D004: Treat provenance/authority as explicit verification context, not the truth of natural-language intent.
 - D005: The license remains the repository's custom MIT+NO; no third-party material is relicensed by importing a citation or dataset reference.
+
+- D006 (2026-12-19): Expanded prior-art review identifies direct overlaps in the original contribution; hold G1. No alternate thesis approved and no change to the license or core semantics.

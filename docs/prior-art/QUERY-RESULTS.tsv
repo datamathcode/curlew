@@ -1,0 +1,159 @@
+query_id	route	query	retrieved_records	source_ids
+Q01	ranked web search	AI generated code formal verification language programming language specifically designed LLM verified coding specification proof 2025 2026	6	S0001,S0002,S0003,S0004,S0005,S0006
+Q02	ranked web search	AI-native verification programming language proof carrying code LLM language effects specification human approval verified software	6	S0007,S0008,S0009,S0010,S0002,S0003
+Q03	ranked web search	"vericoding" formally verified LLM code synthesis programming language proof specification benchmark 2025 2026	6	S0004,S0011,S0012,S0013,S0014,S0015
+Q04	ranked web search	LLM code generation formal verification programming language independently specified intent proof checking code synthesis Dafny Verus Lean evaluation	6	S0004,S0016,S0017,S0018,S0019,S0020
+Q05	ranked web search	AI generated code specification tampering reward hacking verification benchmark Dafny Lean proof cheating adversarial	6	S0021,S0022,S0023,S0012,S0022,S0024
+Q06	ranked web search	large language model formal specification generation adequacy correctness verifiable code specification testing mutation benchmark 2025 2026	6	S0025,S0026,S0027,S0028,S0029,S0015
+Q07	ranked web search	formal verification AI agents proof carrying agents authorization action policy code proof checking execution 2025 2026	6	S0030,S0031,S0032,S0033,S0034,S0035
+Q08	ranked web search	AI agent programming language type effect system verification tool calls capabilities language runtime policy 2025 2026	6	S0036,S0037,S0038,S0039,S0040,S0041
+Q09	ranked web search	LLM agent runtime security formal verification authorization effects proof carrying policy action verification programming language	6	S0042,S0031,S0043,S0032,S0044,S0045
+Q10	ranked web search	formal specification to verified executable code proof carrying code independent safety policy producer consumer proof checker authorization Necula	6	S0046,S0047,S0048,S0049,S0050,S0051
+Q11	ranked web search	proof carrying authorization certified code execution authorization logic policy proof carrying authentication Appel Felten	6	S0052,S0053,S0054,S0055,S0056,S0057
+Q12	ranked web search	language based security policy enforcing trace effects typestate resource usage temporal contracts effect systems history expressions programming language	6	S0058,S0059,S0060,S0061,S0062,S0063
+Q13	ranked web search	type and effect system history effects trace effects regular expressions effect policies access control programming language verification	6	S0064,S0065,S0066,S0067,S0068,S0069
+Q14	ranked web search	programming languages verified I/O trace specification interaction trees effectful programs trace refinement F* Iris verification	6	S0070,S0071,S0072,S0071,S0073,S0074
+Q15	ranked web search	formal verification trace contracts permitted required events counts ordering programming language history effects resource bounds	6	S0075,S0076,S0077,S0078,S0079,S0080
+Q16	ranked web search	formal verification trusted specification mutation testing weak specification vacuity Dafny IronSpec specification validation formal methods	6	S0081,S0082,S0083,S0084,S0085,S0086
+Q17	ranked web search	program synthesis from specification preventing unrealizable weak specs overfitting counterexample guided inductive synthesis sketch Rosette Synquid	6	S0087,S0088,S0089,S0090,S0091,S0092
+Q18	ranked web search	F* Dijkstra monads effect verification steel concurrent separation logic verified execution effects IO traces	5	S0093,S0094,S0095,S0096,S0096
+Q19	ranked web search	Dafny program verification effect framing ghost trace security policy system Verus Viper verified compilation	6	S0097,S0098,S0099,S0100,S0101,S0102
+Q20	ranked web search	proof carrying code digital signatures proof certificates code identity hash security policy proof reuse proof caching certified compilation	6	S0103,S0050,S0051,S0104,S0105,S0106
+Q21	ranked web search	proof-carrying contracts commitments AI agents cannot break limitations proof runtime agent contracts 2610.28484	5	S0030,S0107,S0108,S0109,S0110
+Q22	ranked web search	ETAS effect typed language agent systems static typing semantics agent effects 2607.17780	5	S0036,S0111,S0112,S0113,S0114
+Q23	ranked web search	Astrogator LLM generated code natural language user intent formal specification verify Ansible 2507.13290	5	S0001,S0115,S0015,S0116,S0117
+Q24	ranked web search	proof carrying AI agents proof carrying agent systems LLM agent code execution proof carrying artifacts authorization	5	S0030,S0118,S0119,S0120,S0121
+Q25	ranked web search	proof carrying agent code proof certificates runtime AI generated code verified software agents specification	5	S0010,S0018,S0122,S0123,S0124
+Q26	ranked web search	AI agent verification language runtime policy formal verification LLM generated code proof "programming language" agentic AI DSL	5	S0125,S0126,S0015,S0001,S0127
+Q27	ranked web search	"agent" "effect system" LLM programming language capability static verification trace policies AI agents	5	S0128,S0129,S0130,S0131,S0132
+Q28	ranked web search	"agent" "proof-carrying" code authorization policy AI agent execution formal contracts	5	S0030,S0108,S0133,S0120,S0134
+Q29	ranked web search	"verified" "agent" formal specification code generation proof-carrying agentic software development human approval immutable specification	5	S0135,S0136,S0018,S0010,S0015
+Q30	ranked web search	history-based access control history effects Skalka Smith Van Horn trace effects	5	S0137,S0077,S0138,S0068,S0068
+Q31	ranked web search	history expressions usage automata type effect system secure service composition Bartoletti Degano Ferrari static verification	5	S0139,S0140,S0141,S0142,S0143
+Q32	ranked web search	typestate temporal properties type systems event trace effect systems quantitative effects resource counts session types	5	S0144,S0145,S0144,S0146,S0147
+Q33	ranked web search	graded monads quantitative effect systems effect quantales sequential effects Gordon flow sensitive effect systems traces	5	S0148,S0148,S0149,S0150,S0151
+Q34	ranked web search	refinement types for I/O protocols effectful computations traces verification language F* Hoare automata	5	S0152,S0072,S0153,S0154,S0155
+Q35	ranked web search	verified runtime enforcement security automata edit automata Schneider Ligatti Bauer Walker enforcement safety policy	5	S0156,S0157,S0158,S0159,S0160
+Q36	ranked web search	programming language verified contracts trace-based specifications event verification trace contract effectful programs Dafny	5	S0161,S0076,S0162,S0163,S0164
+Q37	ranked web search	program verification trace-based postconditions separation logic IO verification VeriFast abstract nested Hoare triples I/O	5	S0165,S0166,S0167,S0168,S0169
+Q38	ranked web search	"proof-carrying" "authorization" runtime code loading authorization revocation security logic	5	S0170,S0171,S0172,S0173,S0174
+Q39	ranked web search	proof carrying code policy parameters certified software deployment signatures proof code cryptographic hash certificate validation	5	S0050,S0051,S0103,S0175,S0104
+Q40	ranked web search	language proof-carrying code certified compilation foundational proof carrying code typed assembly language semantic guarantee	5	S0176,S0177,S0178,S0179,S0180
+Q41	ranked web search	formal verification proof certificate proof producing solver trusted kernel verify artifacts certificate integrity Alethe LFSC SMTCoq	5	S0181,S0182,S0183,S0184,S0185
+Q42	ranked web search	in-toto supply chain attestations policy verification trusted build signed artifacts admission control Sigstore policy controller	5	S0186,S0187,S0188,S0189,S0188
+Q43	ranked web search	"proof" "attestation" formal verification software supply chain evidence certified artifact deployment admission code	5	S0190,S0191,S0192,S0193,S0194
+Q44	ranked web search	verification evidence assurance cases GSN confidence formal proof assumptions evidence provenance safety assurance software formal methods	5	S0195,S0196,S0197,S0198,S0196
+Q45	ranked web search	epistemic type system evidence types formal proof trust assumptions runtime checks programming language proof graded evidence	5	S0199,S0200,S0201,S0202,S0203
+Q46	ranked web search	gradual verification program verification runtime checks static proofs partial specifications gradual verification language	5	S0204,S0205,S0206,S0207,S0208
+Q47	ranked web search	LLM verification benchmark specification cheating "specification hacking" formal verification code agents spec loopholes	5	S0209,S0021,S0023,S0210,S0211
+Q48	ranked web search	formal spec generation benchmarking completeness correctness natural language program specifications mutations Dafny VERINA SpecBench Proof	5	S0025,S0212,S0004,S0029,S0213
+Q49	ranked web search	"specification" "generation" "verification" LLM Dafny formal specification benchmark strong postcondition 2026	5	S0003,S0022,S0022,S0214,S0215
+Q50	ranked web search	AI code verification code synthesis verification guided repair structured counterexample feedback beyond DafnyBench Laurel 2026	5	S0016,S0216,S0217,S0021,S0213
+L01	arXiv literature search	"formal verification" "LLM-generated code" "specification" "authorization"	8	S0218,S0219,S0220,S0221,S0222,S0223,S0224,S0225
+L02	arXiv literature search	"effect" "trace" agent systems programming language static semantics policy monitors	8	S0036,S0036,S0036,S0036,S0036,S0036,S0036,S0226
+L03	arXiv literature search	"proof-carrying" "agent" constraints execution authorization	8	S0134,S0134,S0227,S0228,S0229,S0230,S0231,S0232
+L04	arXiv literature search	"code generation" specification tampering hacking proof verification Dafny Lean	8	S0021,S0018,S0021,S0018,S0233,S0021,S0025,S0234
+L05	arXiv literature search	"formal specification" "code generation" "human" approval proof verification agent	8	S0235,S0235,S0018,S0236,S0237,S0238,S0239,S0240
+L06	arXiv literature search	"trace" "effect" "policy" resource usage verification type system	8	S0241,S0241,S0241,S0242,S0243,S0242,S0244,S0244
+L07	arXiv literature search	"proof-carrying code" "policy" "certificate" "specification" deployment	8	S0122,S0122,S0122,S0245,S0246,S0247,S0247,S0122
+L08	arXiv literature search	"verification" "LLM" code generation proof checking benchmark adversarial specification	8	S0248,S0249,S0250,S0251,S0252,S0253,S0254,S0249
+Q51	ranked web search	"programming language" "AI agents" contracts SMT solver verification language Edict Dafny effect	5	S0128,S0255,S0256,S0257,S0258
+Q52	ranked web search	"programming language" "AI-generated" "verification" language compiler contracts AI first proof language GitHub	5	S0259,S0260,S0261,S0262,S0263
+Q53	ranked web search	"programming language" "AI" "preconditions" "postconditions" "LLM" Z3 language GitHub	5	S0264,S0265,S0256,S0255,S0266
+Q54	ranked web search	"AI-native" "programming language" formal verification proof contracts compile time GitHub	5	S0267,S0268,S0269,S0270,S0271
+Q55	ranked web search	"programming language" "AI agents" "verified" proof compiler contracts SMT GitHub language	5	S0259,S0272,S0125,S0273,S0274
+Q56	ranked web search	"LLM" "programming language" "proof" "verification" generated code formal language 2026 DSL	5	S0275,S0276,S0277,S0278,S0279
+Q57	ranked web search	AI language "design by contract" AI agents programming language SMT compile time code generation verification GitHub projects	5	S0280,S0281,S0282,S0283,S0266
+Q58	ranked web search	site:github.com "programming language" "formal verification" "AI agents"	5	S0284,S0281,S0285,S0272,S0286
+Q59	ranked web search	site:github.com "programming language" "AI-generated code" "verification"	5	S0260,S0259,S0287,S0288,S0289
+Q60	ranked web search	site:github.com "programming language" "AI" "Z3" "contracts" language compiler	5	S0260,S0290,S0041,S0291,S0292
+Q61	ranked web search	AI generated code formal verification language "proof-carrying" language github proof contracts	5	S0293,S0277,S0294,S0295,S0296
+Q62	ranked web search	"specification" "approved" "Lean" "prover" AlphaProof Code machine code 2026	5	S0010,S0297,S0298,S0009,S0299
+Q63	ranked web search	AI program verification agent generative systems MIT xv6 machine code formal verification 2026 formal spec	5	S0300,S0301,S0125,S0009,S0135
+Q64	ranked web search	AI agent tool call verification formal languages deterministic policy intent authorization proof certificate 2026 agent	5	S0302,S0032,S0303,S0304,S0305
+Q65	ranked web search	LLM agent safety tool invocation verification runtime policy formal methods agent security AgentSpec AgentGuard GuardAgent	5	S0306,S0307,S0308,S0309,S0310
+Q66	ranked web search	AgentSpec customizable runtime enforcement language LLM agents rules policy formal 2025	5	S0308,S0311,S0312,S0313,S0314
+Q67	ranked web search	formally verified agentic AI policies temporal logic action authorization agent constraints runtime monitors 2026	5	S0315,S0031,S0316,S0043,S0317
+Q68	ranked web search	software agent execution guard human authorization intent drift plan tool call formal verification digest policy agent security 2026	5	S0318,S0319,S0320,S0321,S0322
+Q69	ranked web search	computer security compositional contracts contract refinement assume guarantee interface automata trace outcomes required permitted behavior	5	S0323,S0324,S0325,S0326,S0327
+Q70	ranked web search	formal specification requirements must may transitions modal transition systems refinement permitted mandatory behaviors	5	S0328,S0329,S0330,S0331,S0332
+Q71	ranked web search	permissions obligations prohibitions deontic logic runtime enforcement policy specification action trace formal verification	5	S0333,S0334,S0335,S0336,S0337
+Q72	ranked web search	logic proof irrelevance proof carrying evidence proof types trust assumption assurance certification "proof" programming language	5	S0338,S0339,S0340,S0203,S0202
+Q73	ranked web search	formal methods proof certificate stale proof reuse source digest semantic identity versioned proof artifacts verification incremental caching	5	S0341,S0342,S0343,S0344,S0345
+Q74	ranked web search	software formal verification verify proof generation specification validation code generation LLM sycophancy formal verifiability benchmark specification adequacy	5	S0346,S0002,S0028,S0347,S0348
+Q75	ranked web search	"Proof-Carrying Contracts" "Airlock" PDF proof execution constraint formal agent contract authors	5	S0030,S0107,S0108,S0349,S0350
+Q76	ranked web search	"ETAS: An Effect-Typed Language for Agent Systems" pdf formal semantics	5	S0036,S0114,S0113,S0111,S0113
+Q77	ranked web search	"No Certificate, No Execution" "Certified Traces" PDF proof memory replay	5	S0134,S0351,S0351,S0351,S0351
+Q78	ranked web search	"Djinnlang" "unambiguity" public paper github prototype effects	5	S0352,S0352,S0353,S0354,S0352
+Q79	ranked web search	"AgentCap" capability runtime authorization "provenance" PDF formal	5	S0042,S0355,S0356,S0356,S0357
+Q80	ranked web search	"Proof-Carrying Code Completions" PDF safety property Dafny DavisPL	5	S0358,S0293,S0359,S0296,S0360
+Q81	ranked web search	"VeriScale" "Adversarial Test-Suite Scaling" code specification benchmark paper	5	S0248,S0361,S0362,S0363,S0364
+Q82	ranked web search	"trace effects" "type" "Skalka" trace effect analysis programming languages	5	S0138,S0077,S0365,S0137,S0366
+Q83	ranked web search	"history-based" "effects" "Bartoletti" resource usage policy type effect system	5	S0365,S0367,S0368,S0139,S0369
+Q84	ranked web search	"temporal" "effect" system "must" "may" effects programming language required arbitrary traces	5	S0370,S0371,S0372,S0373,S0374
+Q85	ranked web search	"must effects" programming language effect system guaranteed effects resource use	4	S0375,S0151,S0376,S0377
+Q86	ranked web search	"quantitative effect systems" "resource" grading lower bounds effect system programming	5	S0378,S0379,S0380,S0381,S0382
+Q87	ranked web search	"must" "may" "effect" analysis static program analysis must write may write lower bounds count	5	S0383,S0384,S0385,S0386,S0387
+Q88	ranked web search	"proof-carrying code" "AI" agent code completion verified safety policy GitHub formal verification	5	S0388,S0389,S0390,S0122,S0391
+Q89	ranked web search	"proof-carrying" software agent "certified" "specification" code formal verification 2026	5	S0392,S0393,S0394,S0395,S0110
+Q90	ranked web search	"specification" "ambiguity" "LLM" verified code generated specification deterministic trace formal verification	5	S0396,S0397,S0398,S0399,S0400
+Q91	ranked web search	"incomplete specifications" "program verification" specification strength "mutation" formal software analysis	5	S0401,S0402,S0403,S0404,S0405
+Q92	ranked web search	"proof-carrying" code "signature" code consumer policy proof certificate dynamic execution verification cache	5	S0103,S0051,S0050,S0104,S0406
+Q93	ranked web search	formal verification agent code proof checking benchmark "specification" exploit cheating forbidden annotations formal languages Lean Dafny	5	S0021,S0407,S0022,S0408,S0409
+Q94	ranked web search	LLM program proof generated specifications verified code safety "adversarial" specification integrity GitHub benchmark 2026	5	S0002,S0410,S0411,S0010,S0412
+Q95	ranked web search	Vow programming language formal verification design CEGIS agent proof Vow effect capability	5	S0284,S0413,S0414,S0415,S0416
+Q96	ranked web search	Vera language formal verification benchmark effects contracts machine readable diagnostics github aallan	5	S0417,S0418,S0419,S0420,S0421
+Q97	ranked web search	Kodo programming language AI contracts intent author compiler SMT effects evidence authorization	5	S0422,S0423,S0424,S0425,S0260
+Q98	ranked web search	Edict language verification certificates proof carrying skills formal verification WASM capability effect system	5	S0426,S0128,S0427,S0272,S0428
+Q99	ranked web search	"programming language" "AI agents" "proof" "verification" "language" "certificate" github	5	S0429,S0430,S0431,S0295,S0257
+Q100	ranked web search	"AI" "formal verification" "programming language" "proof-carrying" compile program new language effect 2026 arxiv	5	S0277,S0432,S0433,S0434,S0435
+Q101	ranked web search	Anthropic Rattle programming language formal verification Rust x86 research official Anthropic December 19 2026	5	S0436,S0437,S0438,S0439,S0440
+Q102	ranked web search	site:anthropic.com Rattle programming language formal verification Rattle	5	S0441,S0442,S0443,S0444,S0445
+Q103	ranked web search	site:github.com/anthropics Rattle verified language compiler	5	S0436,S0437,S0446,S0447,S0448
+Q104	ranked web search	Rattle programming language formal verification proofs language design spec verification compiler github	5	S0436,S0446,S0447,S0449,S0450
+Q105	ranked web search	"NOUS" "agentic programming language" cost bound dossier proof github	5	S0451,S0452,S0453,S0454,S0455
+Q106	ranked web search	"Proof-Carrying Code Completions" DavisPL PCCC GitHub	5	S0359,S0293,S0296,S0360,S0456
+Q107	ranked web search	"proof carrying" "code" "approval" "verified" AI agents artifacts language execution certificate 2026	5	S0457,S0458,S0459,S0460,S0461
+Q108	ranked web search	"AI-native" language "verification" contracts effects "proof" Rattle Vera Vow Edict comparison	5	S0462,S0463,S0256,S0464,S0465
+Q109	ranked web search	"AI" "verification" programming language "proof" typed contracts formal verification language December 2026 Rattle competitors	5	S0436,S0466,S0467,S0262,S0468
+Q110	ranked web search	"proof-carrying" "AI" "agent" language artifact verified policy specification execution paper December 2026	5	S0030,S0469,S0118,S0470,S0471
+Q111	ranked web search	"specification" "code" "approval" "formal verification" "agent" fresh proofs code changes authorization AI programming language	5	S0472,S0473,S0474,S0475,S0476
+Q112	ranked web search	"proof-carrying" "code" "specification" "AI" "trace" "certification" implementation source program verification deployment	5	S0477,S0478,S0479,S0480,S0481
+Q113	ranked web search	Jacquard FriendMachine programming language effect rows content addressed reviewer approval github	5	S0482,S0483,S0484,S0485,S0486
+Q114	ranked web search	Thermite programming language Forge per obligation assurance Lean Verus effects contracts github dollspace	5	S0487,S0488,S0489,S0490,S0491
+Q115	ranked web search	Truss Bret Taylor programming language proof conformance provider replayable proof github	5	S0285,S0492,S0493,S0494,S0495
+Q116	ranked web search	Quodlang Malek Ait Ouaret programming language determinism contracts z3 github	5	S0255,S0496,S0497,S0498,S0256
+Q117	ranked web search	Muro Ricardo Corral language dependent type system spec evidence run github	5	S0499,S0500,S0501,S0502,S0503
+Q118	ranked web search	LOOM umbraaeternaa language provenance trust gate effects github	5	S0504,S0505,S0506,S0507,S0508
+Q119	ranked web search	Sigil Takashi Ikeda language compiler specification intent effects github	5	S0509,S0510,S0511,S0512,S0513
+Q120	ranked web search	Boruna escapeboy workflow capability evidence bundles github	4	S0514,S0515,S0516,S0517
+Q121	ranked web search	Aver jasisz language intent effects Lean Dafny verification github	5	S0518,S0519,S0520,S0162,S0161
+Q122	ranked web search	SEMAPRAX Wavect language graph revision bound patches contracts evidence github	5	S0521,S0522,S0523,S0524,S0525
+Q123	ranked web search	Canlang Vince Liem language independently authored examples contracts github	5	S0526,S0527,S0528,S0529,S0530
+Q124	ranked web search	Gallowglass sigilante programming language contract proof status github	5	S0531,S0256,S0532,S0533,S0534
+Q125	ranked web search	Millipede Graydon Hoare Lean verified compiler cost bounds GitHub	5	S0535,S0536,S0537,S0538,S0256
+Q126	ranked web search	Calor programming language contracts effects SMT Juan Rivera github	5	S0539,S0540,S0541,S0542,S0543
+Q127	ranked web search	Prove Magnus Knutas language contract refinement intent source license compiler	5	S0544,S0545,S0546,S0547,S0548
+Q128	ranked web search	Lion Andrue Anderson language Lean kernel proof TLA verification github	5	S0549,S0550,S0551,S0552,S0553
+Q129	ranked web search	AILANG Sunholo agent language effect system formal verification contracts github	5	S0554,S0555,S0556,S0557,S0558
+Q130	ranked web search	"agentlanguages.dev" catalogue verification AI programming languages Rattle Jacquard Thermite	5	S0256,S0490,S0559,S0560,S0561
+Q131	ranked web search	differential verification software evolution semantic differences specifications contract changes proof carrying patches	5	S0562,S0563,S0564,S0565,S0566
+Q132	ranked web search	semantic differencing contracts preconditions postconditions verification witness behavioral compatibility regression verification	5	S0567,S0568,S0569,S0570,S0571
+Q133	ranked web search	verification specification evolution contract refinement differential verification trace effects permissions capabilities	5	S0572,S0573,S0574,S0575,S0576
+Q134	ranked web search	proof carrying software updates patches verification policy evolution certificate revision	5	S0577,S0051,S0578,S0104,S0579
+Q135	ranked web search	formal verification behavior change semantic diff trace equivalence counterexamples software version	4	S0580,S0581,S0582,S0583
+Q136	ranked web search	API contract compatibility SMT counterexample specification evolution behavioral subtyping	5	S0584,S0585,S0586,S0587,S0588
+Q137	ranked web search	formal verification program changes differential contracts regression verification relational verification	5	S0589,S0590,S0591,S0592,S0593
+Q138	ranked web search	semantic versioning effect type system change compatibility proof authorization	5	S0594,S0595,S0596,S0597,S0598
+Q139	ranked web search	authorization policy change analysis semantic diff permissions SMT counterexample AWS IAM Zelkova	5	S0599,S0600,S0601,S0602,S0603
+Q140	ranked web search	temporal policy differencing LTL language inclusion counterexample specification evolution	4	S0604,S0605,S0606,S0607
+Q141	ranked web search	proof carrying code policy update revocation revalidation certificates software	5	S0577,S0579,S0608,S0609,S0610
+Q142	ranked web search	software supply chain change impact signed attestations in toto policy version authorization	5	S0611,S0612,S0613,S0614,S0615
+Q143	ranked web search	specification mining mutation testing contract evolution AI generated program specification weakening	5	S0616,S0617,S0618,S0619,S0619
+Q144	ranked web search	automated detection specification weakening proof engineering theorem change regression verify Dafny	5	S0620,S0621,S0085,S0622,S0082
+Q145	ranked web search	AI generated code contract seals proof approval spec revision change Quod Jacquard LOOM	5	S0623,S0624,S0504,S0625,S0626
+Q146	ranked web search	site:dl.acm.org regression verification semantic differencing contracts	4	S0627,S0628,S0629,S0630
+Q147	ranked web search	site:usenix.org authorization policy semantic difference verification access control changes	5	S0631,S0632,S0631,S0633,S0634
+Q148	ranked web search	site:ieeexplore.ieee.org software contract evolution specification change verification	5	S0635,S0636,S0637,S0638,S0639
+Q149	ranked web search	site:dblp.org differential verification regression verification software contracts	4	S0640,S0641,S0642,S0643
+Q150	ranked web search	site:arxiv.org specification evolution semantic differencing policies authorization effect verification	3	S0644,S0644,S0644
