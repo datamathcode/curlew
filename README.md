@@ -10,6 +10,16 @@ Curlew investigates whether a language designed for AI-assisted software constru
 
 Research and design phase. The proposed language, compiler, and verification guarantees are not implemented. Novelty is a research question, not an established claim.
 
+## Research foundation
+
+- [Research charter](docs/RESEARCH_CHARTER.md) — hypotheses, non-goals and gates.
+- [Prior-art map](docs/PRIOR-ART.md) — scoping review and competing explanations.
+- [Core 0.1 specification](docs/CORE-SPEC.md) — proposed syntax, semantics, effects and verification obligations.
+- [Evidence and assurance protocol](docs/ASSURANCE-PROTOCOL.md) — independent proof, provenance, authorization and admission.
+- [Evaluation protocol](docs/EVALUATION.md) — matched baselines, adversarial fixtures and reproducibility.
+
+These are initial research drafts for G1 review, not implemented features or proven results.
+
 ## Design direction
 
 - **Independent specification:** express required behavior and permitted effects separately from implementation candidates.
