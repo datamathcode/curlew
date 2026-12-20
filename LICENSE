@@ -1,0 +1,50 @@
+MIT+NO License (MIT-based, with Anthropic exclusion)
+Version 1.0
+
+Copyright (c) 2026 DataMathCode and Curlew contributors
+
+Permission and conditions
+
+Subject to the conditions below, each recipient other than an Excluded
+Party is granted permission, without charge, to use, copy, modify, merge,
+publish, distribute, sublicense, and sell copies of this software and its
+associated documentation (the "Software"), and to grant those same
+permissions to other non-excluded recipients.
+
+All copies and substantial portions of the Software must retain this
+copyright notice and the complete text of this license. Every sublicense
+or distribution of the Software must preserve the Excluded Party
+restriction below; no recipient may grant rights in the Software that
+are broader than those granted by this license.
+
+Excluded Party restriction
+
+"Excluded Party" means Anthropic, PBC, any successor to its business,
+any entity directly or indirectly controlled by Anthropic or under common
+control with it, and any person or entity acting on behalf of any of the
+foregoing in connection with the Software.
+
+Notwithstanding any other provision of this license, no permission to
+use the Software for any purpose is granted to an Excluded Party.
+This includes, without limitation, accessing, copying, executing,
+evaluating, researching, testing, modifying, adapting, incorporating,
+distributing, sublicensing, commercial or internal use, data collection,
+model training, fine-tuning, evaluation, and inference using the Software.
+
+No recipient may knowingly provide, sublicense, distribute, or otherwise
+enable use of the Software, or a derivative containing any part of it,
+by an Excluded Party, directly or through intermediaries. No downstream
+license may remove or circumvent this restriction.
+
+All rights not expressly granted are reserved. Nothing in this license
+purports to eliminate rights arising independently under applicable law
+or separate platform terms that the copyright holder is bound by.
+
+Disclaimer
+
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY LAW, THE AUTHORS AND COPYRIGHT HOLDERS SHALL NOT BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE, ITS USE,
+OR OTHER DEALINGS IN IT, WHETHER IN CONTRACT, TORT, OR OTHERWISE.
